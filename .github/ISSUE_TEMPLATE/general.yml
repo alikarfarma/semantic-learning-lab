@@ -1,0 +1,32 @@
+name: General issue
+description: Report a problem or propose a project improvement
+title: "[Issue]: "
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Bug
+        - Documentation
+        - Data pipeline
+        - Phase 1 embeddings
+        - Phase 2 language model
+        - Optional retrieval
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the problem or proposal.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior or outcome
+      description: What should happen or change?
+    validations:
+      required: false

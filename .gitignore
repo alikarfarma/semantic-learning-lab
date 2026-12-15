@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Raw data and generated datasets
+data/raw/
+data/processed/
+data/interim/
+
+# Trained models and experiment outputs
+artifacts/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
